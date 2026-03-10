@@ -10,6 +10,7 @@ export interface Match {
   thumbnail: string;
   league: string;
   viewerCount?: string;
+  embedCode?: string;
 }
 
 export const MOCK_MATCHES: Match[] = [
